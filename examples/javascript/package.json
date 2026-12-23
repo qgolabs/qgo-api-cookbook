@@ -1,0 +1,8 @@
+{
+  "name": "qgo-api-cookbook-js",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "openai": "^4.70.0"
+  }
+}
